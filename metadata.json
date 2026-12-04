@@ -1,0 +1,6 @@
+{
+  "name": "Pisces",
+  "description": "An empathetic conversational AI sanctuary for stress and anxiety relief, pairing calm zodiac Pisces visuals with celestial progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
